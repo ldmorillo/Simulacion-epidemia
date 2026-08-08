@@ -58,6 +58,7 @@ Pruebas hechas sobre una grilla de 1000×1000 celdas (1 millón de personas), co
 | Paralelo, 8 hilos | 3,183 ms | 1.66x |
 
 *(Máquina de prueba: procesador con soporte de 8 hilos lógicos.)*
+
 *Los tiempos exactos pueden variar unos cientos de milisegundos entre ejecuciones según la carga del sistema en ese momento, pero el patrón se mantiene consistente entre corridas: el paralelo con 1 hilo por debajo del secuencial, el mayor salto entre 1 y 4 hilos, y un estancamiento del speedup entre 4 y 8 hilos.*
 
 ### Lectura de los resultados
